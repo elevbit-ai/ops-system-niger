@@ -1,0 +1,57 @@
+﻿================================================================================
+  PUBLICACAO GLOBAL - OpS System Niger 1.0.2 (PT/EN)
+  Joaquim Pedro de Morais Filho | USAcomment.com
+  04/07/2026 00:57:34
+================================================================================
+
+[ONLINE] Pagina LAN OpS Niger
+       http://192.168.1.3:8080/ops-niger/
+
+[ONLINE] APK LAN
+       http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2.apk
+
+[ONLINE] EXE LAN
+       http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2.exe
+
+[ONLINE] MSI LAN
+       http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2%20Setup.msi
+
+[ONLINE] ZIP LAN
+       http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2_Completo.zip
+
+[ONLINE] OpS Suite LAN
+       http://192.168.1.3:8080/ops-suite/
+
+[PUBLICADO] GoFile ZIP Completo
+       https://gofile.io/d/kfcawJ
+
+[PUBLICADO] GoFile APK Android
+       https://gofile.io/d/8zjA0W
+
+[PUBLICADO] GoFile EXE Windows
+       https://gofile.io/d/GYIuNE
+
+[PUBLICADO] GoFile MSI Instalador
+       https://gofile.io/d/q2PVYW
+
+[PUBLICADO] Litterbox APK (72h)
+       https://litter.catbox.moe/6d7x2z.apk
+
+[PUBLICADO] Litterbox ZIP Completo (72h)
+       https://litter.catbox.moe/0d35wq.zip
+
+[PUBLICADO] Tmpfiles APK
+       https://tmpfiles.org/dl/wMwrarw0KGKx/ops_system_niger_1.0.2.apk
+
+[PUBLICADO] Tmpfiles ZIP Completo
+       https://tmpfiles.org/dl/wlw9aWwAK6yD/ops_system_niger_1.0.2_completo.zip
+
+[FALHA] Torrent
+       Não é possível chamar um método em uma expressão de valor nulo.
+
+[INFO] Torrent: Não é possível chamar um método em uma expressão de valor nulo.
+
+================================================================================
+PAGINA: C:\Users\franc\PublicServer\ops-niger\index.html
+DIVULGUE: WhatsApp, Telegram, Reddit, Facebook, USAcomment.com, Torrent
+================================================================================

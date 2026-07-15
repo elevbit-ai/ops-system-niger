@@ -1,0 +1,77 @@
+﻿[
+    {
+        "nome":  "Pagina LAN OpS Niger",
+        "url":  "http://192.168.1.3:8080/ops-niger/",
+        "status":  "ONLINE"
+    },
+    {
+        "nome":  "APK LAN",
+        "url":  "http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2.apk",
+        "status":  "ONLINE"
+    },
+    {
+        "nome":  "EXE LAN",
+        "url":  "http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2.exe",
+        "status":  "ONLINE"
+    },
+    {
+        "nome":  "MSI LAN",
+        "url":  "http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2%20Setup.msi",
+        "status":  "ONLINE"
+    },
+    {
+        "nome":  "ZIP LAN",
+        "url":  "http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2_Completo.zip",
+        "status":  "ONLINE"
+    },
+    {
+        "nome":  "OpS Suite LAN",
+        "url":  "http://192.168.1.3:8080/ops-suite/",
+        "status":  "ONLINE"
+    },
+    {
+        "nome":  "GoFile ZIP Completo",
+        "url":  "https://gofile.io/d/kfcawJ",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "GoFile APK Android",
+        "url":  "https://gofile.io/d/8zjA0W",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "GoFile EXE Windows",
+        "url":  "https://gofile.io/d/GYIuNE",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "GoFile MSI Instalador",
+        "url":  "https://gofile.io/d/q2PVYW",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "Litterbox APK (72h)",
+        "url":  "https://litter.catbox.moe/6d7x2z.apk",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "Litterbox ZIP Completo (72h)",
+        "url":  "https://litter.catbox.moe/0d35wq.zip",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "Tmpfiles APK",
+        "url":  "https://tmpfiles.org/dl/wMwrarw0KGKx/ops_system_niger_1.0.2.apk",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "Tmpfiles ZIP Completo",
+        "url":  "https://tmpfiles.org/dl/wlw9aWwAK6yD/ops_system_niger_1.0.2_completo.zip",
+        "status":  "PUBLICADO"
+    },
+    {
+        "nome":  "Torrent",
+        "url":  "Não é possível chamar um método em uma expressão de valor nulo.",
+        "status":  "FALHA"
+    }
+]

@@ -1,0 +1,237 @@
+================================================================================
+  OpS System Niger 1.0.2 — PAGINA OFICIAL (versao TXT do index.html)
+  Smart Inventory & Cash Flow for Nigerian Small Merchants
+================================================================================
+
+CRIADOR / CREATOR
+  Joaquim Pedro de Morais Filho
+  USAcomment.com
+  zicutake@mail.ru
+  Ecossistema OpS 2026
+
+================================================================================
+TITULO / TITLE
+================================================================================
+
+  PT: Estoque Inteligente & Fluxo de Caixa para Comerciantes Nigerianos
+  EN: Smart Inventory & Cash Flow for Nigerian Small Merchants
+
+  Versao: 1.0.2
+  Plataformas: Android (APK) + Windows (EXE portatil + MSI instalador)
+  Sem login / No login required
+
+================================================================================
+DOWNLOAD OFICIAL — SEM LOGIN / OFFICIAL DOWNLOAD — NO LOGIN
+================================================================================
+
+Pacote completo com APK, EXE portatil, MSI instalador, tutoriais e pagina HTML.
+Distribuicao livre em mirrors publicos e torrent.
+
+ARQUIVOS LOCAIS (mesma pasta desta pagina):
+  OpS_System_Niger_1.0.2_Completo.zip  — Pacote completo (~48 MB)
+  OpS_System_Niger_1.0.2_Completo.torrent — Arquivo torrent
+  OpS_System_Niger_1.0.2.apk           — Android (~11.5 MB)
+  OpS System Niger 1.0.2.exe           — Windows portatil (~17.6 MB)
+  OpS System Niger 1.0.2 Setup.msi     — Instalador Windows (~17.7 MB)
+
+PAGINA HTML:
+  index.html (esta pagina em formato web)
+  PAGINA_OPS_SYSTEM_NIGER.txt (esta pagina em formato texto)
+
+REENTRY (todos os links):
+  https://rentry.co/ops-niger-102-jpmf
+
+================================================================================
+ANDROID (APK)
+================================================================================
+
+  ~11.5 MB | Android 7.0+ | Interface Nigerian Pidgin
+
+  GoFile APK:
+    https://gofile.io/d/8zjA0W
+
+  Litterbox APK (72h):
+    https://litter.catbox.moe/6d7x2z.apk
+
+  Tmpfiles APK:
+    https://tmpfiles.org/dl/wMwrarw0KGKx/ops_system_niger_1.0.2.apk
+
+  LAN APK:
+    http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2.apk
+
+================================================================================
+WINDOWS (EXE + MSI)
+================================================================================
+
+  ~17.6 MB | Win 7-11 | Offline-first
+
+  GoFile MSI (recomendado / recommended):
+    https://gofile.io/d/q2PVYW
+
+  GoFile EXE portatil:
+    https://gofile.io/d/GYIuNE
+
+  LAN MSI:
+    http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2%20Setup.msi
+
+  LAN EXE:
+    http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2.exe
+
+================================================================================
+PACOTE COMPLETO (ZIP)
+================================================================================
+
+  Conteudo: APK + EXE + MSI + tutoriais + HTML + LEIA-ME + INSTALAR.bat
+
+  GoFile ZIP:
+    https://gofile.io/d/kfcawJ
+
+  Litterbox ZIP (72h):
+    https://litter.catbox.moe/0d35wq.zip
+
+  Tmpfiles ZIP:
+    https://tmpfiles.org/dl/wlw9aWwAK6yD/ops_system_niger_1.0.2_completo.zip
+
+  LAN ZIP:
+    http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2_Completo.zip
+
+================================================================================
+TORRENT — PACOTE COMPLETO / COMPLETE PACKAGE
+================================================================================
+
+  Baixe via uTorrent, qBittorrent ou Transmission. Sem cadastro.
+
+  GoFile .torrent:
+    https://gofile.io/d/88VCQQ
+
+  Litterbox .torrent (72h):
+    https://litter.catbox.moe/kjmnbo.torrent
+
+  LAN .torrent:
+    http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2_Completo.torrent
+
+MAGNET LINK:
+  magnet:?xt=urn:btih:d4d4038faaf21dd3e1e2753864443c67f5ad2bc7&dn=OpS_System_Niger_1.0.2_Completo.zip&xl=48330442&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&ws=https%3A%2F%2Fgofile.io%2Fd%2FkfcawJ&ws=https%3A%2F%2Flitter.catbox.moe%2F0d35wq.zip&ws=https%3A%2F%2Ftmpfiles.org%2Fdl%2Fwlw9aWwAK6yD%2Fops_system_niger_1.0.2_completo.zip
+
+================================================================================
+BADGES / RECURSOS
+================================================================================
+
+  OFFLINE | PIDGIN | FIADO | SMART AI | QR | ESC/POS
+
+================================================================================
+MODULOS DO SISTEMA / SYSTEM MODULES
+================================================================================
+
+  Goods .......... Estoque 200k+ / 200k+ stock
+  Sell & Buy ..... Vendas rapidas / Quick sales
+  Cash Flow ...... Entradas e saidas / In-out cash
+  Fiado .......... VIP / Regular / Late
+  Smart AI ....... Liga/desliga / On-off toggle
+  QR Code ........ Cache offline
+  Receipt ........ Impressao ESC/POS
+  Sync ........... Opcional / Optional
+  Report ......... PDF diario
+  History ........ Historico completo / Full log
+
+================================================================================
+COMO INSTALAR / HOW TO INSTALL
+================================================================================
+
+  PT:
+    1. Baixe APK, MSI ou ZIP completo
+    2. Windows: duplo clique no MSI (recomendado)
+    3. Android: ative fontes desconhecidas
+    4. Abra — funciona offline, sem login
+
+  EN:
+    1. Download APK, MSI or complete ZIP
+    2. Windows: double-click MSI (recommended)
+    3. Android: enable unknown sources
+    4. Open — works offline, no login
+
+================================================================================
+DOCUMENTACAO ADICIONAL
+================================================================================
+
+  TUTORIAL_OPS_SYSTEM_NIGER.txt
+  DESCRICAO_SISTEMA_OPS_NIGER.txt
+  LEIA-ME.txt
+
+================================================================================
+MIRRORS — DOWNLOAD EM TODA A REDE / DOWNLOAD EVERYWHERE
+================================================================================
+
+  [ONLINE] Pagina LAN OpS Niger
+           http://192.168.1.3:8080/ops-niger/
+
+  [ONLINE] APK LAN
+           http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2.apk
+
+  [ONLINE] EXE LAN
+           http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2.exe
+
+  [ONLINE] MSI LAN
+           http://192.168.1.3:8080/ops-niger/OpS%20System%20Niger%201.0.2%20Setup.msi
+
+  [ONLINE] ZIP LAN
+           http://192.168.1.3:8080/ops-niger/OpS_System_Niger_1.0.2_Completo.zip
+
+  [ONLINE] OpS Suite LAN
+           http://192.168.1.3:8080/ops-suite/
+
+  [PUBLICADO] GoFile ZIP Completo
+              https://gofile.io/d/kfcawJ
+
+  [PUBLICADO] GoFile APK Android
+              https://gofile.io/d/8zjA0W
+
+  [PUBLICADO] GoFile EXE Windows
+              https://gofile.io/d/GYIuNE
+
+  [PUBLICADO] GoFile MSI Instalador
+              https://gofile.io/d/q2PVYW
+
+  [PUBLICADO] Litterbox APK (72h)
+              https://litter.catbox.moe/6d7x2z.apk
+
+  [PUBLICADO] Litterbox ZIP Completo (72h)
+              https://litter.catbox.moe/0d35wq.zip
+
+  [PUBLICADO] Tmpfiles APK
+              https://tmpfiles.org/dl/wMwrarw0KGKx/ops_system_niger_1.0.2.apk
+
+  [PUBLICADO] Tmpfiles ZIP Completo
+              https://tmpfiles.org/dl/wlw9aWwAK6yD/ops_system_niger_1.0.2_completo.zip
+
+  [PUBLICADO] GoFile Torrent
+              https://gofile.io/d/88VCQQ
+
+  [PUBLICADO] Litterbox Torrent (72h)
+              https://litter.catbox.moe/kjmnbo.torrent
+
+  [SEED] Magnet Link Torrent
+         magnet:?xt=urn:btih:d4d4038faaf21dd3e1e2753864443c67f5ad2bc7&dn=OpS_System_Niger_1.0.2_Completo.zip&xl=48330442&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&ws=https%3A%2F%2Fgofile.io%2Fd%2FkfcawJ&ws=https%3A%2F%2Flitter.catbox.moe%2F0d35wq.zip&ws=https%3A%2F%2Ftmpfiles.org%2Fdl%2Fwlw9aWwAK6yD%2Fops_system_niger_1.0.2_completo.zip
+
+  [PUBLICADO] Pagina Publica Rentry (PT/EN)
+              https://rentry.co/ops-niger-102-jpmf
+
+  Ecossistema OpS:
+    http://192.168.1.3:8080/ops-suite/
+
+  Portfolio do criador:
+    http://192.168.1.3:8080/joaquim-pedro/
+
+================================================================================
+RODAPE / FOOTER
+================================================================================
+
+  (c) 2026 Joaquim Pedro de Morais Filho — USAcomment.com
+  OpS System Niger 1.0.2 · Smart Inventory & Cash Flow · Ecossistema OpS
+
+  Pagina HTML original: C:\Users\franc\PublicServer\ops-niger\index.html
+  Gerado em: 04/07/2026
+
+================================================================================
+FIM — PAGINA_OPS_SYSTEM_NIGER.txt
+================================================================================

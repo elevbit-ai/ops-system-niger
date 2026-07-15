@@ -1,0 +1,16 @@
+﻿__pycache__/
+build/
+dist/
+.venv/
+venv/
+*.exe
+*.msi
+*.apk
+*.iso
+*.img
+*.zip
+*.7z
+*.dll
+*.log
+.DS_Store
+Thumbs.db
